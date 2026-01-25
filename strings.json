@@ -1,0 +1,20 @@
+{
+  "en": {
+    "nav_home": "Home",
+    "nav_company": "Company",
+    "nav_products": "Products",
+    "nav_certs": "Certifications",
+    "nav_gallery": "Gallery",
+    "nav_contacts": "Contacts",
+    "footer_rights": "© 2026 All rights reserved"
+  },
+  "it": {
+    "nav_home": "Home",
+    "nav_company": "Azienda",
+    "nav_products": "Prodotti",
+    "nav_certs": "Certificazioni",
+    "nav_gallery": "Galleria",
+    "nav_contacts": "Contatti",
+    "footer_rights": "© 2026 Diritti riservati"
+  }
+}

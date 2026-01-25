@@ -12,15 +12,22 @@
 
 <body>
 <div id="page">
-    <div id="languageMenu">
+<!--    <div id="languageMenu">
         <div class="languageLink"><a href="./EN/Home_EN.html">English</a></div>
         <div class="languageLink"><a href="./DE/Home_DE.html">Deutsch</a></div>
+    </div>
+-->
+    <div id="languageMenu">
+        <div class="languageLink"><a href="#" onclick="setLanguage('en')">English</a></div>
+        <div class="languageLink"><a href="#" onclick="setLanguage('de')">Deutsch</a></div>
+        <div class="languageLink"><a href="#" onclick="setLanguage('it')">Italiano</a></div>
     </div>
 
     <div id="header">
         <div align="center"><img></div>
     </div>
 
+<!--
     <div id="menuBar">
         <div class="menuLink"><a href="IT/Home_IT.html">Home</a></div>
         <div class="menuLink"><a href="IT/Company_IT.html">Azienda</a></div>
@@ -28,6 +35,14 @@
         <div class="menuLink"><a href="IT/Certificates_IT.html">Certificazioni</a></div>
         <div class="menuLink"><on href="IT/Gallery_IT.html">Galleria</on></div>
         <div class="menuLink"><a href="IT/Contacts_IT.html">Contatti</a></div>
+    </div>-->
+    <div id="menuBar">
+        <div class="menuLink"><a href="IT/Home_IT.html" data-i18n="nav_home">Home</a></div>
+        <div class="menuLink"><a href="IT/Company_IT.html" data-i18n="nav_company">Azienda</a></div>
+        <div class="menuLink"><a href="IT/Products_v2_IT.html" data-i18n="nav_products">Prodotti</a></div>
+        <div class="menuLink"><a href="IT/Certificates_IT.html" data-i18n="nav_certs">Certificazioni</a></div>
+        <div class="menuLink"><a href="IT/Gallery_IT.html" data-i18n="nav_gallery">Galleria</a></div>
+        <div class="menuLink"><a href="IT/Contacts_IT.html" data-i18n="nav_contacts">Contatti</a></div>
     </div>
 
     <div id="spacer"></div>
@@ -147,15 +162,51 @@
             </script>
         </div>
     </div>
+
+    <!--
     <div id="footer">
         <div class="footerElementL"><img src="./Media/Logos/LOGO_2.png" height="33px" style="padding: 0px"></div>
         <div class="footerElement">A. Arceri Società Agricola s.s.</div>
         <div class="footerElement">P. IVA 02486630805</div>
         <div class="footerElement">© 2026 Diritti riservati</div>
+    </div>-->
+
+    <div id="footer">
+        <div class="footerElementL"><img src="./Media/Logos/LOGO_2.png" height="33px"></div>
+        <div class="footerElement">A. Arceri Società Agricola s.s.</div>
+        <div class="footerElement">P. IVA 02486630805</div>
+        <div class="footerElement" data-i18n="footer_rights">© 2026 Diritti riservati</div>
     </div>
 </div>
 
+<script>
+    async function setLanguage(lang) {
+        try {
+            const response = await fetch('./strings.json');
+            const data = await response.json();
+            const translations = data[lang];
 
+            // Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[key]) {
+                    el.innerText = translations[key];
+                }
+            });
+
+            // Optional: Save preference to browser
+            localStorage.setItem('preferredLang', lang);
+        } catch (error) {
+            console.error("Could not load translations:", error);
+        }
+    }
+
+    // Auto-load saved language or default to Italian
+    window.onload = () => {
+        const savedLang = localStorage.getItem('preferredLang') || 'it';
+        setLanguage(savedLang);
+    };
+</script>
 
 </body>
 </html>
