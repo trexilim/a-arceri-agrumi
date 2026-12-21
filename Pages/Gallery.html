@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Galleria - A. Arceri</title>
+    <title data-i18n="title_gallery">Galleria - A. Arceri</title>
     <link rel="shortcut icon" href="../Media/Logos/logo_cut.png" />
     <link rel="stylesheet" type="text/css" href="../Stylesheets/header_AA.css" />
     <link rel="stylesheet" type="text/css" href="../Stylesheets/content_AA.css" />
@@ -39,69 +39,45 @@
 
     <div id="content">
         <div class="contentBar" style=" height: 615px">
-            <div class="contentCluster" style="width: 12%">
-                <div>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833">
-                        &nbsp
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833; cursor:pointer" onclick="showDivs(cl, slideIndex)">
-                        Clementine
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833; cursor:pointer" onclick="showDivs(ar, slideIndex)">
-                        Arance
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833">
-                        &nbsp;
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E368                        var x=33">
-                        &nbsp;
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833">
-                        &nbsp;
-                    </t>
-                    <t style="width: 100%; padding-bottom: 10px; color: #E36833; cursor:pointer" onclick="showDivs(tac, slideIndex)">
-                        Tacle
-                    </t>
-                    <t style="width: 90%; padding-bottom: 10px; color: #E36833; cursor:pointer" onclick="showDivs(ma, slideIndex)">
-                        Mandarini
-                    </t>
-                    <t style="width: 90%; padding-bottom: 10px; color: #E36833">
-                        &nbsp
-                    </t>
+            <div class="contentCluster catalogNavGrid" style="width: 34%">
+                <div class="catalogNavRow">
+                    <span class="catalogNavItem"></span>
+                    <span class="catalogVariety" onclick="showDivs(ag, slideIndex)" data-i18n="nav_orchards">Agrumeti</span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogCategory" onclick="showDivs(cl, slideIndex)" data-i18n="nav_clementine">Clementine</span>
+                    <span class="catalogNavItem"></span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogCategory" onclick="showDivs(ar, slideIndex)" data-i18n="nav_arance">Arance</span>
+                    <span class="catalogVariety" onclick="showDivs(na, slideIndex)">Navel</span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogNavItem"></span>
+                    <span class="catalogVariety" onclick="showDivs(mo, slideIndex)">Moro</span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogNavItem"></span>
+                    <span class="catalogVariety" onclick="showDivs(ta, slideIndex)">Tarocco</span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogNavItem"></span>
+                    <span class="catalogVariety" onclick="showDivs(va, slideIndex)">Valencia</span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogCategory" onclick="showDivs(tac, slideIndex)" data-i18n="nav_tacle">Tacle</span>
+                    <span class="catalogNavItem"></span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogCategory" onclick="showDivs(ma, slideIndex)" data-i18n="nav_mandarini">Mandarini</span>
+                    <span class="catalogNavItem"></span>
+                </div>
+                <div class="catalogNavRow">
+                    <span class="catalogNavItem"></span>
+                    <span class="catalogVariety" onclick="showDivs(pa, slideIndex)" data-i18n="nav_packaging">Packaging</span>
                 </div>
             </div>
-            <div class="contentCluster" style="width: 12%">
-                <div>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(ag, slideIndex)">
-                        Agrumeti
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px">
-                        &NonBreakingSpace;
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(na, slideIndex)">
-                        Navel
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(mo, slideIndex)">
-                        Moro
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(ta, slideIndex)">
-                        Tarocco
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(va, slideIndex)">
-                        Valencia
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px">
-                        &NonBreakingSpace;
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px">
-                        &NonBreakingSpace;
-                    </b>
-                    <b style="width: 90%; padding-bottom: 10px; margin-left: 15px; cursor:pointer" onclick="showDivs(pa, slideIndex)">
-                        Packaging
-                    </b>
-                </div>
-            </div>
-            <div class="contentCluster" style="width: 76%; height: 100%">
+            <div class="contentCluster" style="width: 66%; height: 100%">
                 <map>
                     <div class="w3-display-container" align="center" style="height: 100%">
                         <button class="button buttonColor w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
@@ -227,8 +203,8 @@
     <div id="footer">
         <div class="footerElementL"><img src="../Media/Logos/LOGO_2.png" height="33px" style="padding: 0px"></div>
         <div class="footerElement">A. Arceri Società Agricola s.s.</div>
-        <div class="footerElement">P. IVA 02486630805</div>
-        <div class="footerElement">© 2020 Diritti riservati</div>
+        <div class="footerElement"><span data-i18n="label_vat">P. IVA</span> 02486630805</div>
+        <div class="footerElement" data-i18n="footer_rights_2020">© 2020 Diritti riservati</div>
     </div>
 </div>
 

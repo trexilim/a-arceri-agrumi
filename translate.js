@@ -20,6 +20,32 @@ async function setLanguage(lang) {
             }
         });
 
+        const languageNames = { it: 'Italiano', de: 'Deutsch', en: 'English', fr: 'Français' };
+        document.querySelectorAll('#languageMenu a').forEach(el => {
+            const active = el.textContent.trim() === languageNames[lang];
+            el.classList.toggle('active', active);
+            if (active) {
+                el.setAttribute('aria-current', 'true');
+            } else {
+                el.removeAttribute('aria-current');
+            }
+        });
+
+        const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+        const activePagePath = /\/Pages\/Products\/[^/]+$/i.test(currentPath)
+            ? currentPath.replace(/\/Products\/[^/]+$/i, '/Products.html')
+            : currentPath === '/' ? '/index.html' : currentPath;
+        document.querySelectorAll('#menuBar a').forEach(el => {
+            const linkPath = new URL(el.href, window.location.href).pathname.replace(/\/+$/, '') || '/';
+            const active = linkPath.toLowerCase() === activePagePath.toLowerCase();
+            el.classList.toggle('active', active);
+            if (active) {
+                el.setAttribute('aria-current', 'page');
+            } else {
+                el.removeAttribute('aria-current');
+            }
+        });
+
         // Save preference and update the <html> lang attribute for SEO
         localStorage.setItem('preferredLang', lang);
         document.documentElement.lang = lang;

@@ -26,6 +26,11 @@
 	color: #E36833;
 }
 
+.languageLink a.active
+{
+	color:#417F5E;
+}
+
 .languageLink a:hover
 {
 	color: #417F5E;
@@ -34,10 +39,10 @@
 /*--------------------Logo-Header--------------------*/
 #header {
 	width: 100%;
-	height:175px;
+	height:125px;
 
 	background: url("../Media/Logos/LOGO_2.png") white no-repeat center;
-	background-size: 525px;
+	background-size: 312.5px auto;
 
 }
 
@@ -62,7 +67,7 @@
 
 	float:left;
 
-	font-size:16px;
+	font-size:14px;
 	font-weight:bold;
 
 	/*overflow: hidden;*/
@@ -76,7 +81,7 @@
 
 	float:left;
 
-	font-size:16px;
+	font-size:14px;
 	font-weight:bold;
 
 	overflow: hidden;
@@ -117,6 +122,10 @@
 	color: #417F5E;
 }
 .menuLink a:hover
+{
+	color: #E36833;
+}
+.menuLink a.active
 {
 	color: #E36833;
 }

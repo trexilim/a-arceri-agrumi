@@ -1,6 +1,7 @@
 #content{
 
-    width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
     padding: 0px 25px 5px 25px;
     height: 100%;
     min-height: 640px;
@@ -50,6 +51,89 @@
     /*vertical-align: middle;*/
     margin-left: 25px;
     color: black;
+}
+
+.contactDetails
+{
+    width: 40%;
+    font-size: 16px;
+}
+
+.contactRow
+{
+    display: grid;
+    grid-template-columns: 37.5% minmax(0, 1fr);
+    column-gap: 25px;
+    align-items: start;
+}
+
+.contactKey
+{
+    color: #417F5E;
+    font-weight: bold;
+    text-align: right;
+}
+
+.contactValue
+{
+    min-width: 0;
+    color: black;
+}
+
+.contactGroupEnd
+{
+    margin-bottom: 12px;
+}
+
+.catalogNavGrid
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.catalogNavRow
+{
+    display: grid;
+    grid-template-columns: 50% calc(50% - 15px);
+    column-gap: 15px;
+}
+
+.catalogNavItem,
+.catalogCategory,
+.catalogVariety
+{
+    display: block;
+    padding-bottom: 10px;
+}
+
+.contentCluster .catalogCategory
+{
+    color: #E36833;
+    text-align: right;
+}
+
+.contentCluster a.catalogCategory
+{
+    float: none;
+    margin: 0;
+}
+
+.catalogVariety
+{
+    padding-left: 15px;
+    color: #417F5E;
+    font-weight: bold;
+}
+
+.catalogNavGrid [onclick]
+{
+    cursor: pointer;
+}
+
+.contentCluster .mySlides
+{
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .contentCluster a{
