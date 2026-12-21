@@ -428,6 +428,34 @@
         padding-top: 16px;
     }
 
+    #content .contentBar.titleBar {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+        flex-wrap: nowrap;
+    }
+
+    #content .contentBar.titleBar > .contentCluster {
+        flex: 0 1 auto;
+        width: auto !important;
+        max-width: none;
+        min-width: 0;
+        height: auto !important;
+        float: none;
+        font-size: clamp(16px, 5.2vw, 22px) !important;
+    }
+
+    #content .contentBar.titleBar .contentCluster > t,
+    #content .contentBar.titleBar .contentCluster > b {
+        display: inline;
+        width: auto !important;
+        float: none;
+        margin: 0 !important;
+        padding: 0;
+        text-align: left;
+        white-space: nowrap;
+    }
+
     #content .contentBar > .contentCluster {
         width: 100% !important;
         max-width: 100%;
