@@ -136,6 +136,18 @@
     object-fit: contain;
 }
 
+.calendarImageFrame
+{
+    overflow: hidden;
+}
+
+.calendarImageFrame > img
+{
+    width: 133.333%;
+    max-width: none;
+    margin-left: -10%;
+}
+
 .contentCluster a{
     /*background-color: #FF8000;*/
     float: left;
