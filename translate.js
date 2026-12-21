@@ -1,11 +1,8 @@
+const stringsUrl = new URL('./strings.json', document.currentScript.src);
+
 async function setLanguage(lang) {
     try {
-        // We look for strings.json in the root. 
-        // If a page is in a subfolder, we try to find it there or one level up.
-        let path = './strings.json';
-        
-        // Basic check: if we are in a subfolder, adjust the path
-        const response = await fetch(path).catch(() => fetch('../strings.json'));
+        const response = await fetch(stringsUrl);
         
         if (!response.ok) throw new Error('Could not find strings.json');
         
