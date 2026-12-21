@@ -12,6 +12,19 @@ body {
     /*overflow: scroll;*/
 }
 
+html {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: 100%;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    min-width: 320px;
+}
+
 #page
 {
     margin: auto;
@@ -27,6 +40,20 @@ a
 {
     text-decoration:none;
     color: black;
+}
+
+img {
+    max-width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #E36833;
+    outline-offset: 3px;
 }
 
 .button a
@@ -81,3 +108,37 @@ a
 .button{border:none;display:inline-block;height:30px; font-size: 15px; width: 40px;vertical-align:middle;text-decoration:none;color:inherit;background-color:inherit;text-align:center;cursor:pointer;white-space:nowrap}
 .buttonColor{color:white;background-color:#417F5E}
 .buttonColor:hover{color:#E36833;background-color: #417F5E}
+
+@media (max-width: 800px) {
+    #footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        float: none;
+        padding: 8px 12px;
+    }
+
+    .footerElement,
+    .footerElementL {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50%;
+        height: auto;
+        min-height: 44px;
+        float: none;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+
+    .footerElement,
+    .footerElementL {
+        padding: 6px 4px;
+    }
+}

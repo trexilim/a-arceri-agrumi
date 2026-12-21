@@ -164,3 +164,111 @@
 	/*background-color: #2c86c9;*/
 	font-size: 14px;
 }
+
+@media (max-width: 800px) {
+	#languageMenu {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0 6px;
+		width: 100%;
+		height: auto;
+		padding: 4px 8px;
+		box-sizing: border-box;
+	}
+
+	.languageLink {
+		width: auto;
+		height: auto;
+		min-width: 64px;
+		flex: 1 1 auto;
+		padding: 0;
+	}
+
+	.languageLink:empty {
+		display: none;
+	}
+
+	.languageLink a {
+		display: block;
+		padding: 10px 6px;
+	}
+
+	#header {
+		height: 105px;
+		background-size: min(78vw, 280px) auto;
+	}
+
+	#menuBar {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 2px;
+		height: auto;
+		padding: 4px 8px;
+		box-sizing: border-box;
+		overflow: visible;
+	}
+
+	.menuLink,
+	.linkCluster {
+		width: auto;
+		height: auto;
+		min-width: 0;
+		float: none;
+		padding: 0;
+		overflow: visible;
+		font-size: 14px;
+	}
+
+	.menuLink a,
+	.menuLink on {
+		display: flex;
+		min-height: 44px;
+		align-items: center;
+		justify-content: center;
+		padding: 8px 4px;
+	}
+
+	.linkCluster {
+		grid-column: 1 / -1;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 0 8px;
+		transition: none;
+	}
+
+	.linkCluster:hover {
+		height: auto;
+	}
+
+	.link,
+	.subLink {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: auto;
+		height: auto;
+		min-height: 44px;
+		float: none;
+		padding: 4px 8px;
+	}
+
+	.linkCluster a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 40px;
+	}
+}
+
+@media (max-width: 480px) {
+	#header {
+		height: 90px;
+	}
+
+	#menuBar {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		padding: 4px;
+	}
+}
